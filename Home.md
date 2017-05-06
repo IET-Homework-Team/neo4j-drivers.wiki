@@ -7,5 +7,5 @@ Here we specify the tasks we completed for our homework project. Some of the tas
 
 ## Tasks completed by us:
 Each of these have their own wiki page where you can find more information.
-* ### Static Analysis Using SonarQube & Codacy
+* ### [Static Analysis Using SonarQube & Codacy](https://github.com/IET-Homework-Team/neo4j-drivers/wiki/Static-Analysis-Using-SonarQube-&-Codacy)
 * ### Generating Code Coverage Reports Using The JaCoCo Plugin For Gradle
