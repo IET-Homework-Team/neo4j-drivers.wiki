@@ -8,6 +8,7 @@
 # Setting up SonarQube with Gradle
 If you want to use SonarQube for code analysis, you have the choice of using a server of your own or the online SonarQube service.
 ## Using a local server
+Requirements: Java 8 (or higher) installation on the server machine
 1. Download the [SonarQube](https://www.sonarqube.org/) server and install it.
 1. Add the SonarQube plugin to Gradle by adding the following line to _build.gradle_:
 `plugins {
@@ -43,4 +44,5 @@ If you want to use SonarQube for code analysis, you have the choice of using a s
      id "org.sonarqube" version "2.4"
    }
    ```
+   It is advised to put the code above to the beginning of the file, because only certain blocks can precede a _plugins_ block and putting anything else in front of it will cause an error when Gradle is building the project.
 1. Perform a git push
