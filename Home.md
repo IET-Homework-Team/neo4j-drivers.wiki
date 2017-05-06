@@ -6,6 +6,6 @@ Here we specify the tasks we completed for our homework project. Some of the tas
 * Making unit tests (JUnit)
 
 ## Tasks completed by us:
-### Static Analysis Using SonarQube & Codacy
-
-### Generating Code Coverage Reports Using The JaCoCo Plugin For Gradle
+Each of these have their own wiki page where you can find more information.
+* ### Static Analysis Using SonarQube & Codacy
+* ### Generating Code Coverage Reports Using The JaCoCo Plugin For Gradle
