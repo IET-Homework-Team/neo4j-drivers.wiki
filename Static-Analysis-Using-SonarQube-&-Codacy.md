@@ -49,6 +49,6 @@ Requirements: Java 8 (or higher) installation on the server machine
 
 ***
 
-We used the online service for code analysis. This screenshot shows the state of the project after we finished it. We considered the code duplications as false positives.
+We used the online service for code analysis. This screenshot shows the state of the project after we finished it. We considered the code duplications as false positives. There were 3 more remaining issues, but these were pusposely left like that. (More details on these are in the GitHub issues.)
 
 ![SonarQube Project Page](https://scontent.ftsr1-2.fna.fbcdn.net/v/t35.0-12/18362545_1392359767496272_661308250_o.png?oh=71da3664445fa6193086195ded9b871b&oe=5911BC24)
