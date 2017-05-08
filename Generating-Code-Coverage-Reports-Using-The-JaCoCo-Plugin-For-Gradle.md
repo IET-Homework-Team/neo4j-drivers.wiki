@@ -1,3 +1,5 @@
+### Jacoco
+
 To enable the JaCoCo plugin and XML reporting, add the following to the _build.gradle_ file:
 ```
 //Enable the plugin
@@ -11,7 +13,6 @@ jacocoTestReport {
   }
 }
 ```
-### Jacoco
 
 Get the results in xml and also html. The result html for the project looks like this:
 
@@ -22,6 +23,12 @@ If we got into the Neo4JReactiveSession we can see exactly which code blocks are
 ![](https://github.com/pettomi/res/blob/master/jacocoresultcode.png)
 
 Red means it is not covered at all and green means it is covered. Now you know what tests are missing and you can write the tests you need.
+
+After the test are written:
+
+![](https://github.com/pettomi/res/blob/master/jacococoverageaftertests.png)
+
+More green the better! :)
 
 ### SonarQube
 Code coverage on the main page, after finishing test improvements.
