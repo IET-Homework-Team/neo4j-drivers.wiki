@@ -1,4 +1,3 @@
-![This is a test](https://upload.wikimedia.org/wikipedia/commons/3/36/Chocolate_Hills.jpg)
 # Welcome to the IET-Homework-Team/neo4j-drivers wiki!
 
 Here we specify the tasks we completed for our homework project. Some of the tasks that we could choose from were already completed by the original developer. These are listed here:
