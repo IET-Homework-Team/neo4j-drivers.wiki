@@ -2,7 +2,7 @@ For this to work, we need to download and install some plugins for Eclipse. By u
 
 ![](http://www.vogella.com/tutorials/EclipseGradle/img/xmarketplace_buildship.png.pagespeed.ic.P01REM2ip_.png)
 
-to handle the project itself, and:
+use Buildship Gradle to handle the project itself, and:
 
 ![](http://junit-tools.org/images/getting_started/marketplace.png)
 
