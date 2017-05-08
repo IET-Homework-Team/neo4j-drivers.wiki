@@ -52,3 +52,17 @@ Requirements: Java 8 (or higher) installation on the server machine
 We used the online service for code analysis. This screenshot shows the state of the project after we finished it. We considered the code duplications as false positives. There were 3 more remaining issues, but these were pusposely left like that. (More details on these are in the GitHub issues.)
 
 ![SonarQube Project Page](https://scontent.ftsr1-2.fna.fbcdn.net/v/t35.0-12/18362545_1392359767496272_661308250_o.png?oh=71da3664445fa6193086195ded9b871b&oe=5911BC24)
+
+# Setting up FindBugs plugin in Eclipse
+
+It would be so good to know where are or where can be problems in your code. This little tool helps you find those bugs which could have been hours of your time or in worse case you would have never found, just after deployment. You can download this plugin to Eclipse from the marketplace and after that you only have to click on the findbugs option in your project and it finds the problems in your code.
+
+![](https://github.com/pettomi/res/blob/master/finbugstutorial.png)
+
+When I run it on our project it only found one bug in the code:
+
+![](https://github.com/pettomi/res/blob/master/findbugscode.png)
+
+You can also see an explanation of the bug:
+
+![](https://github.com/pettomi/res/blob/master/findbugs%20explanation.png)
