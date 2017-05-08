@@ -46,3 +46,9 @@ Requirements: Java 8 (or higher) installation on the server machine
    ```
    It is advised to put the code above to the beginning of the file, because only certain blocks can precede a _plugins_ block and putting anything else in front of it will cause an error when Gradle is building the project.
 1. Perform a git push
+
+***
+
+We used the online service for code analysis. This screenshot shows the state of the project after we finished it. We considered the code duplications as false positives.
+
+![SonarQube Project Page](https://scontent.ftsr1-2.fna.fbcdn.net/v/t35.0-12/18362545_1392359767496272_661308250_o.png?oh=71da3664445fa6193086195ded9b871b&oe=5911BC24)
